@@ -28,3 +28,4 @@ if st.button("Generate Marketing Message"):
 if st.button("Simulate Onboarding"):
     st.subheader("Client Onboarding Message")
     st.write(simulate_onboarding(company_name))
+streamlit
